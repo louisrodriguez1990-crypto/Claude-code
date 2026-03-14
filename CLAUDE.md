@@ -19,8 +19,10 @@ built on top of [Claude Code](https://github.com/anthropics/claude-code).
 ```
 Claude-code/
 ├── CLAUDE.md          # This file — AI assistant guidance
+├── requirements.txt   # Python dependencies
 ├── .git/              # Git metadata (never modify directly)
-└── src/               # Source code (add subdirectories as the project grows)
+└── src/
+    └── agent.py       # Main AI agent entry point (Claude Agent SDK)
 ```
 
 > **Note for AI assistants:** As new directories and files are added, update the tree above
@@ -158,9 +160,9 @@ The following require explicit user confirmation before proceeding:
 
 | Concern          | Details                                      |
 |------------------|----------------------------------------------|
-| Language(s)      | TBD                                          |
-| Package manager  | TBD                                          |
-| Runtime          | TBD                                          |
+| Language(s)      | Python 3.11+                                 |
+| Package manager  | pip (`requirements.txt`)                     |
+| Runtime          | `python src/agent.py "<prompt>"`             |
 | CI/CD            | TBD                                          |
 | Claude model IDs | Opus 4.6: `claude-opus-4-6` · Sonnet 4.6: `claude-sonnet-4-6` · Haiku 4.5: `claude-haiku-4-5-20251001` |
 
@@ -180,5 +182,5 @@ require otherwise.
 
 ---
 
-*Last updated: 2026-03-03 — Update this file whenever the project structure, tooling, or
+*Last updated: 2026-03-14 — Update this file whenever the project structure, tooling, or
 conventions change significantly.*
